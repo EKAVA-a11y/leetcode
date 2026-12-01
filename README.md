@@ -108,6 +108,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/EKAVA-a11y/leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/EKAVA-a11y/leetcode/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/EKAVA-a11y/leetcode/tree/master/0070-climbing-stairs) |
@@ -207,6 +208,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/EKAVA-a11y/leetcode/tree/master/0125-valid-palindrome) |
 | [0383-ransom-note](https://github.com/EKAVA-a11y/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/EKAVA-a11y/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -384,6 +386,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/EKAVA-a11y/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/EKAVA-a11y/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -419,4 +422,8 @@
 |  |
 | ------- |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/EKAVA-a11y/leetcode/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
