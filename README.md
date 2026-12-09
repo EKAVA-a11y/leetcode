@@ -51,6 +51,7 @@
 | [1979-find-greatest-common-divisor-of-array](https://github.com/EKAVA-a11y/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/EKAVA-a11y/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/EKAVA-a11y/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/EKAVA-a11y/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/EKAVA-a11y/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/EKAVA-a11y/leetcode/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/EKAVA-a11y/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -356,6 +357,7 @@
 | [0389-find-the-difference](https://github.com/EKAVA-a11y/leetcode/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/EKAVA-a11y/leetcode/tree/master/0832-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/EKAVA-a11y/leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/EKAVA-a11y/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Combinatorics
 |  |
 | ------- |
@@ -419,6 +421,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/EKAVA-a11y/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/EKAVA-a11y/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Doubly-Linked List
 |  |
@@ -437,6 +440,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/EKAVA-a11y/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Knapsack Problem
 |  |
 | ------- |
