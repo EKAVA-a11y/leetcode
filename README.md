@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/EKAVA-a11y/leetcode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/EKAVA-a11y/leetcode/tree/master/0011-container-with-most-water) |
+| [0051-n-queens](https://github.com/EKAVA-a11y/leetcode/tree/master/0051-n-queens) |
 | [0059-spiral-matrix-ii](https://github.com/EKAVA-a11y/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/EKAVA-a11y/leetcode/tree/master/0064-minimum-path-sum) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/EKAVA-a11y/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -452,6 +453,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/EKAVA-a11y/leetcode/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/EKAVA-a11y/leetcode/tree/master/0051-n-queens) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/EKAVA-a11y/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 ## Knapsack Problem
 |  |
@@ -463,4 +465,8 @@
 | ------- |
 | [0322-coin-change](https://github.com/EKAVA-a11y/leetcode/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/EKAVA-a11y/leetcode/tree/master/0518-coin-change-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/EKAVA-a11y/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
